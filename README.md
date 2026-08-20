@@ -26,6 +26,16 @@ The platform combines structured world best courses, hands-on training, expert m
 
 YOLO aims to make quality skill-based education more accessible while helping learners develop practical knowledge, improve employability, and prepare for professional careers.
 
+<p align="center">
+  <img 
+    width="280" 
+    height="490" 
+    alt="YOLO App Screenshot" 
+    src="https://github.com/user-attachments/assets/afe3c028-105b-48c1-95a2-57d12c01b21b"
+  />
+</p>
+
+
 ### Project Vision
 
 > Bridge the gap between academic education and industry requirements by making practical, skill-based learning accessible to everyone.
@@ -48,6 +58,15 @@ This creates a gap between:
 YOLO was developed to help reduce this gap by providing structured, industry-oriented learning opportunities through a mobile platform.
 
 ---
+<p align="center">
+  <img 
+    width="280" 
+    height="490" 
+    alt="YOLO App Screenshot" 
+    src="https://github.com/user-attachments/assets/18bb97bd-53d7-4af9-96d5-46837f7e7ac7"
+  />
+</p>
+
 
 ## Key Features
 
