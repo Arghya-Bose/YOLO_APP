@@ -22,7 +22,7 @@
 
 **YOLO (Skills-Based E-Learning Mobile App)** is a comprehensive skill-based e-learning platform developed to address the gap between traditional academic education and industry requirements.
 
-The platform combines structured courses, hands-on training, expert mentorship, certification, interactive learning resources, multilingual support, and career development opportunities into a single mobile learning ecosystem.
+The platform combines structured world best courses, hands-on training, expert mentorship, certification, interactive learning resources, multilingual support, and career development opportunities into a single mobile learning ecosystem.
 
 YOLO aims to make quality skill-based education more accessible while helping learners develop practical knowledge, improve employability, and prepare for professional careers.
 
@@ -56,19 +56,17 @@ YOLO was developed to help reduce this gap by providing structured, industry-ori
 YOLO provides structured courses focused on practical and industry-relevant skills.
 
 * Structured learning paths
-* Industry-oriented content
+* World best courses
 * Beginner-friendly learning resources
 * Self-paced learning
 * Practical skill development
 
-### Video-Based Learning
+### Dynamic Course Discovery
 
-The application supports video-based educational content to provide learners with an interactive learning experience.
+The application dynamically discovers and updates high-quality courses from leading online learning platforms and educational sources, helping learners find relevant and up-to-date learning opportunities in real time.
 
-* Course videos
-* Video lessons
-* Learning resources
-* Progress-based learning
+* Skill and category-based recommendations
+* Industry-relevant course discovery
 
 ### Live Classes
 
@@ -88,9 +86,6 @@ YOLO includes **three certification levels** designed to represent different sta
 
 The platform is designed to connect learners with expert guidance and mentorship to help them understand practical industry requirements.
 
-### Multilingual Support
-
-YOLO incorporates multilingual learning support to improve accessibility and make digital education available to learners from different linguistic backgrounds.
 
 ### Internship Opportunities
 
@@ -129,7 +124,6 @@ This real-world adoption provided valuable experience in developing, testing, de
 ### Mobile Development
 
 * Java
-* Kotlin
 * XML
 * Android Studio
 
@@ -187,41 +181,6 @@ The YOLO application follows a mobile-first architecture where the Android clien
 
 ---
 
-## Core Modules
-
-### 1. Authentication
-
-Handles user registration, login, and account management using Firebase Authentication.
-
-### 2. Course Management
-
-Provides access to available courses, course details, learning materials, and course-related information.
-
-### 3. Video Learning
-
-Provides video-based educational content using Android-compatible media playback technologies.
-
-### 4. Live Classes
-
-Supports access to live learning sessions and instructor-led educational activities.
-
-### 5. Reading Zone
-
-Provides additional reading materials and educational resources.
-
-### 6. Certification
-
-Provides structured certification levels based on the learner's progress and completed training.
-
-### 7. Internship Opportunities
-
-Provides career-oriented opportunities that allow learners to connect their newly acquired skills with practical experience.
-
-### 8. User Profile
-
-Provides learners with access to their personal information, learning activities, and platform-related information.
-
----
 
 ## Learning Model
 
@@ -284,7 +243,6 @@ The research focused on:
 The core learning ecosystem was designed around:
 
 * Skill-based courses
-* Video learning
 * Live classes
 * Reading resources
 * Certification
@@ -293,7 +251,7 @@ The core learning ecosystem was designed around:
 
 ### Phase 3: Application Development
 
-The Android application was developed using Java, Kotlin, XML, and Firebase-based services.
+The Android application was developed using Java, XML, and Firebase-based services.
 
 ### Phase 4: Testing and Deployment
 
@@ -328,48 +286,20 @@ The project also provided practical experience in software development, backend 
 
 Potential future improvements include:
 
-* AI-powered course recommendations
+* Video-Based Learning
 * Personalized learning paths
 * AI learning assistant
+* AI-powered course recommendations 
 * Automated skill assessment
 * AI-generated quizzes
 * Advanced learner analytics
 * Digital credential verification
-* Industry-partnered courses
 * Expanded internship and job opportunities
 * Additional language support
 * Scalable cloud infrastructure
 
 ---
 
-## Screenshots
-
-Add application screenshots to the `screenshots` directory.
-
-```text
-screenshots/
-├── home.png
-├── courses.png
-├── course-details.png
-├── live-classes.png
-├── reading-zone.png
-├── certification.png
-└── profile.png
-```
-
-Example:
-
-```markdown
-![YOLO Home Screen](screenshots/home.png)
-
-![YOLO Courses](screenshots/courses.png)
-
-![YOLO Course Details](screenshots/course-details.png)
-```
-
----
-
-## Installation
 
 ### Prerequisites
 
@@ -382,10 +312,6 @@ Before running the project, make sure you have:
 * A Firebase project
 
 ### Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
 
 ### Open the Project
 
@@ -409,29 +335,6 @@ Do not commit private API keys, Firebase service-account credentials, or other s
 
 Contributions and suggestions are welcome.
 
-### Create a Feature Branch
-
-```bash
-git checkout -b feature/your-feature
-```
-
-### Commit Changes
-
-```bash
-git add .
-git commit -m "Add: your feature"
-```
-
-### Push Changes
-
-```bash
-git push origin feature/your-feature
-```
-
-Then create a Pull Request.
-
----
-
 ## License
 
 This project is maintained by the YOLO development team.
@@ -448,29 +351,12 @@ If you intend to reuse, distribute, modify, or commercially deploy this project,
 
 Android Developer and Software Engineering Enthusiast
 
-### Researcher
-
-**Rifat Islam Rana**
-
-### Poster Designer
-
-**Sudoy Kumer Ghosh**
-
 ---
 
 ## Acknowledgements
 
 We would like to thank everyone who contributed to the development, testing, research, design, and early adoption of YOLO.
 
-Special thanks to:
-
-* Learners and early users
-* Mentors and educators
-* Research contributors
-* Testing participants
-* Everyone who supported the project during its development and launch
-
----
 
 ## Contact
 
