@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "759585796042",
+    "firebase_url": "https://pppp-cf3c4-default-rtdb.firebaseio.com",
+    "project_id": "pppp-cf3c4",
+    "storage_bucket": "pppp-cf3c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759585796042:android:96b17c597900910d60e933",
+        "android_client_info": {
+          "package_name": "com.example.myapplication18"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdvGdyHLQ0Sn90o1xMTefkcWixDb72S5k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
