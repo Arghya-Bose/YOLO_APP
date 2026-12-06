@@ -16,10 +16,12 @@
 
         <activity
             android:name="com.example.mynotes.Login"
-            android:exported="false" />
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name="com.example.mynotes.CreateAccount"
-            android:exported="false" />
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name="com.example.mynotes.MainActivity"
             android:exported="false" />
