@@ -24,6 +24,9 @@
             android:name="com.example.mynotes.MainActivity"
             android:exported="false" />
         <activity
+            android:name="com.example.mynotes.WebViewActivity"
+            android:exported="false" />
+        <activity
             android:name="com.example.mynotes.Splash"
             android:exported="true">
             <intent-filter>

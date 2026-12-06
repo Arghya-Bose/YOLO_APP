@@ -1,7 +1,6 @@
 package com.example.myapplication16;
 
 import android.content.Intent;
-import android.net.Uri;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -19,6 +18,8 @@ import com.bumptech.glide.request.RequestListener;
 import com.bumptech.glide.request.target.Target;
 import com.firebase.ui.database.FirebaseRecyclerAdapter;
 import com.firebase.ui.database.FirebaseRecyclerOptions;
+
+import com.example.mynotes.WebViewActivity;
 
 public class MainMainAdapter extends FirebaseRecyclerAdapter<MainMainModel, MainMainAdapter.myViewHolder> {
 
@@ -49,14 +50,15 @@ public class MainMainAdapter extends FirebaseRecyclerAdapter<MainMainModel, Main
                 })
                 .into(holder.itemImage);
 
-        // Open URL on item click
+        // Open URL on item click inside WebViewActivity
         holder.itemView.setOnClickListener(v -> {
             String url = model.getAutoUrl();
             if (url != null && !url.isEmpty()) {
                 if (!url.startsWith("http://") && !url.startsWith("https://")) {
                     url = "http://" + url;
                 }
-                Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+                Intent intent = new Intent(v.getContext(), WebViewActivity.class);
+                intent.putExtra(WebViewActivity.EXTRA_URL, url);
                 intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 v.getContext().startActivity(intent);
             }

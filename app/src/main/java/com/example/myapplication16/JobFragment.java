@@ -1,7 +1,6 @@
 package com.example.myapplication16;
 
 import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -19,6 +18,8 @@ import com.google.firebase.database.DatabaseError;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
+
+import com.example.mynotes.WebViewActivity;
 
 public class JobFragment extends Fragment {
 
@@ -77,7 +78,8 @@ public class JobFragment extends Fragment {
         if (linkUrl != null) {
             imageView.setOnClickListener(v -> {
                 if (isAdded()) { // Ensure still attached before starting activity
-                    Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(linkUrl));
+                    Intent intent = new Intent(requireContext(), WebViewActivity.class);
+                    intent.putExtra(WebViewActivity.EXTRA_URL, linkUrl);
                     startActivity(intent);
                 }
             });
