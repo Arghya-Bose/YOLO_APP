@@ -20,8 +20,13 @@ public class ImageAdapter extends FirebaseRecyclerAdapter<ImageModel, ImageAdapt
 
     @Override
     protected void onBindViewHolder(@NonNull ImageViewHolder holder, int position, @NonNull ImageModel model) {
+        String url = (model != null) ? model.getImageUrl() : null;
+
         Glide.with(holder.imageView.getContext())
-                .load(model.getImageUrl())
+                .load(url)
+                .placeholder(R.drawable.main_img)
+                .error(R.drawable.main_img)
+                .fallback(R.drawable.main_img)
                 .into(holder.imageView);
     }
 
