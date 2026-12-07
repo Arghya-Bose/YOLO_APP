@@ -1,4 +1,4 @@
-package com.example.mynotes;
+package com.learning.mynotes;
 
 import android.content.Intent;
 import android.graphics.Bitmap;
@@ -16,7 +16,7 @@ import android.widget.Toast;
 import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.myapplication16.databinding.ActivityWebViewBinding;
+import com.learning.yolo.databinding.ActivityWebViewBinding;
 
 public class WebViewActivity extends AppCompatActivity {
 

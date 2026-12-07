@@ -1,17 +1,17 @@
-package com.example.mynotes;
+package com.learning.mynotes;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
 import android.os.Bundle;
-import com.example.myapplication16.CoursesFragment;
-import com.example.myapplication16.HomeFragment;
-import com.example.myapplication16.JobFragment;
-import com.example.myapplication16.ProfileFragment;
-import com.example.myapplication16.R;
-import com.example.myapplication16.ReadingFragment;
-import com.example.myapplication16.databinding.ActivityMainBinding;
+import com.learning.yolo.CoursesFragment;
+import com.learning.yolo.HomeFragment;
+import com.learning.yolo.JobFragment;
+import com.learning.yolo.ProfileFragment;
+import com.learning.yolo.R;
+import com.learning.yolo.ReadingFragment;
+import com.learning.yolo.databinding.ActivityMainBinding;
 
 public class MainActivity extends AppCompatActivity {
 

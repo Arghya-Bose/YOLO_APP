@@ -1,4 +1,4 @@
-package com.example.myapplication16;
+package com.learning.yolo;
 
 import android.content.Intent;
 import android.view.LayoutInflater;
@@ -21,7 +21,7 @@ import com.firebase.ui.database.FirebaseRecyclerOptions;
 
 import com.facebook.shimmer.Shimmer;
 import com.facebook.shimmer.ShimmerDrawable;
-import com.example.mynotes.WebViewActivity;
+import com.learning.mynotes.WebViewActivity;
 
 public class MainMainAdapter extends FirebaseRecyclerAdapter<MainMainModel, MainMainAdapter.myViewHolder> {
 

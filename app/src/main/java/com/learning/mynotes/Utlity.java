@@ -1,4 +1,4 @@
-package com.example.mynotes;
+package com.learning.mynotes;
 
 import android.content.Context;
 import android.widget.Toast;

@@ -1,54 +1,48 @@
-package com.example.myapplication16;
+package com.learning.yolo;
 
 import android.os.Bundle;
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
-import androidx.fragment.app.Fragment;
-import androidx.recyclerview.widget.LinearLayoutManager;
-import androidx.recyclerview.widget.RecyclerView;
-
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.Toast;
+
+import androidx.fragment.app.Fragment;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.firebase.ui.database.FirebaseRecyclerOptions;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.Query;
 
-public class ReadingFragment extends Fragment {
-
+public class CoursesFragment extends Fragment {
     RecyclerView recyclerView1, recyclerView2, recyclerView3;
     MainMainAdapter adapter1, adapter2, adapter3;
-
     LinearLayout join;
 
-    public ReadingFragment() {
+    public CoursesFragment() {
         // Required empty public constructor
     }
 
-    @Nullable
     @Override
-    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View view = inflater.inflate(R.layout.fragment_reading, container, false);
+    public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                             Bundle savedInstanceState) {
+
+        View view=  inflater.inflate(R.layout.fragment_courses, container, false);
+
+        join = view.findViewById(R.id.join_live_btn);
 
         recyclerView1 = view.findViewById(R.id.rv_courses_1);
         recyclerView2 = view.findViewById(R.id.rv_courses_2);
         recyclerView3 = view.findViewById(R.id.rv_3);
 
-        join = view.findViewById(R.id.ai_btn);
-
         recyclerView1.setLayoutManager(new LinearLayoutManager(getContext(), LinearLayoutManager.HORIZONTAL, false));
         recyclerView2.setLayoutManager(new LinearLayoutManager(getContext(), LinearLayoutManager.HORIZONTAL, false));
         recyclerView3.setLayoutManager(new LinearLayoutManager(getContext(), LinearLayoutManager.HORIZONTAL, false));
 
-
         join.setOnClickListener(v ->
-                Toast.makeText(requireContext(), "AI Study Guide will be available soon!", Toast.LENGTH_SHORT).show()
+                Toast.makeText(requireContext(), "Live Class will start soon!", Toast.LENGTH_SHORT).show()
         );
-
 
         return view;
     }
@@ -57,9 +51,9 @@ public class ReadingFragment extends Fragment {
     public void onStart() {
         super.onStart();
 
-        //rv1
+       //rv1
         Query query1 = FirebaseDatabase.getInstance()
-                .getReference("bdNews");
+                .getReference("coreToFutureTech");
 
         FirebaseRecyclerOptions<MainMainModel> options1 =
                 new  FirebaseRecyclerOptions.Builder<MainMainModel>()
@@ -72,7 +66,7 @@ public class ReadingFragment extends Fragment {
 
         //rv2
         Query query2 = FirebaseDatabase.getInstance()
-                .getReference("international");
+                .getReference("languageAndSoftSkill");
 
         FirebaseRecyclerOptions<MainMainModel> options2 =
                 new  FirebaseRecyclerOptions.Builder<MainMainModel>()
@@ -85,7 +79,7 @@ public class ReadingFragment extends Fragment {
 
         //rv3
         Query query3 = FirebaseDatabase.getInstance()
-                .getReference("books");
+                .getReference("yoloExtraCourses");
 
         FirebaseRecyclerOptions<MainMainModel> options3 =
                 new  FirebaseRecyclerOptions.Builder<MainMainModel>()

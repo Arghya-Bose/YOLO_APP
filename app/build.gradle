@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.myapplication16'
+    namespace 'com.learning.yolo'
     compileSdk 35
 
     defaultConfig {
-        applicationId "com.example.myapplication18"
+        applicationId "com.learning.yolo"
         minSdk 23
         targetSdk 35
         versionCode 1

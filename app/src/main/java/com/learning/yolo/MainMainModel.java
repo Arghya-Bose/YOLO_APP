@@ -1,4 +1,4 @@
-package com.example.myapplication16;
+package com.learning.yolo;
 
 public class MainMainModel {
     private String image;

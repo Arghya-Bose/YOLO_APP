@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:fillViewport="true"
     android:scrollbars="vertical"
-    tools:context="com.example.mynotes.Login">
+    tools:context="com.learning.mynotes.Login">
 
     <RelativeLayout
         android:layout_width="match_parent"

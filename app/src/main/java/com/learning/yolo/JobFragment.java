@@ -1,4 +1,4 @@
-package com.example.myapplication16;
+package com.learning.yolo;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -19,7 +19,7 @@ import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
 
-import com.example.mynotes.WebViewActivity;
+import com.learning.mynotes.WebViewActivity;
 
 public class JobFragment extends Fragment {
 
